@@ -2,11 +2,13 @@
 # bot-boleto v0.0.1 alpha
 
 Na pasta do projeto, salve:
-```bash
+
 package.json (config).
+
 index.js (código do bot).
+
 Dockerfile (imagem Alpine).
-```
+
 # Rode para criar a imagem
 ```bash
 npm install \
@@ -23,11 +25,13 @@ docker run -d \
   bot-boleto:v0.0.1
 ```
 # O bot estará escutando no endpoint: `http://seu-ip:3000/webhook/evolution` confirma se subiu:
-
+```bash
 ss -ltnp |grep 3000
+```
 # ou
+```bash
 netstat -an |grep 3000
-
+```
 # comandos para validação (onde "boleto" é o trigger do bot, que solicita o cpf/cnpj "06935203552" e qdo informado retorna os titulos vencidos e em aberto.
 
 ```bash
