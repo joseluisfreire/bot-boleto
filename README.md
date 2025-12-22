@@ -30,11 +30,11 @@ netstat -an |grep 3000
 
 curl -X POST http://localhost:3000/webhook/evolution \
   -H "Content-Type: application/json" \
-  -d '{"data":{"from":"5511999999999","message":{"text":"boleto"}}}'
+  -d '{"data":{"from":"5511999999999","message":{"text":"boleto"}}}' \
 
 curl -X POST http://localhost:3000/webhook/evolution \
   -H "Content-Type: application/json" \
-  -d '{"data":{"from":"5511999999999","message":{"text":"06935203552"}}}'
+  -d '{"data":{"from":"5511999999999","message":{"text":"06935203552"}}}' \
 
 # após a validação, basta habilitar e setar o webhook da evolution api apontando para esse end-point.
 
