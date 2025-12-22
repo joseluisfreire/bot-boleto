@@ -2,17 +2,18 @@
 # bot-boleto v0.0.1 alpha
 
 Na pasta do projeto, salve:
-
+```bash
 package.json (config).
 index.js (código do bot).
 Dockerfile (imagem Alpine).
-
+```
 # Rode para criar a imagem
+```bash
 npm install \
 docker build -t bot-boleto:v0.0.1 .
-
+```
 # Suba o container (as variáveis de ambiente "-e MKAUTH_" DEVEM ser substituidas conforme intalação do Mk-auth)
-
+```bash
 docker run -d \
   --name bot-boleto \
   -p 3000:3000 \
@@ -20,7 +21,7 @@ docker run -d \
   -e MKAUTH_CLIENT_ID="Client_Id_98232d775a57a5a743894a9e5a801fc3" \
   -e MKAUTH_CLIENT_SECRET="Client_Secret_aae69ea7b6f401ba59b1c824ca34d081ca56c597" \
   bot-boleto:v0.0.1
-
+```
 # O bot estará escutando no endpoint: `http://seu-ip:3000/webhook/evolution` confirma se subiu:
 
 ss -ltnp |grep 3000
