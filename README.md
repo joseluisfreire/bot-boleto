@@ -7,7 +7,7 @@ index.js (código do bot).
 Dockerfile (imagem Alpine).
 
 # Rode para criar a imagem
-npm install
+npm install \
 docker build -t bot-boleto:v0.0.1 .
 
 # Suba o container (as variáveis de ambiente "-e MKAUTH_" DEVEM ser substituidas conforme intalação do Mk-auth)
