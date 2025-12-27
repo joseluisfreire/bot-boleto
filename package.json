@@ -1,0 +1,14 @@
+{
+  "name": "bot-boleto",
+  "version": "2.0.0",
+  "description": "Bot de boleto para MK-AUTH",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.2"
+  }
+}
+
